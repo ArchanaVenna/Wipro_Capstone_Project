@@ -1,0 +1,367 @@
+2025-09-03T16:23:02.244+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] c.w.archana.AccountServiceApplication    : Starting AccountServiceApplication using Java 21.0.7 with PID 19016 (D:\Capstone Project\AccountService\target\classes started by sss in D:\Capstone Project\AccountService)
+2025-09-03T16:23:02.251+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] c.w.archana.AccountServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-03T16:23:02.310+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-03T16:23:02.312+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AccountService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-03T16:23:02.315+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-03T16:23:02.315+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-03T16:23:04.420+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-03T16:23:04.588+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 157 ms. Found 1 JPA repository interface.
+2025-09-03T16:23:04.856+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4957cb4c-219b-374b-9c48-c11f2afb88ba
+2025-09-03T16:23:05.430+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-09-03T16:23:05.446+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-03T16:23:05.446+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03T16:23:05.514+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-03T16:23:05.516+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3199 ms
+2025-09-03T16:23:06.165+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-03T16:23:06.230+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-03T16:23:06.266+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-03T16:23:06.543+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-03T16:23:06.576+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-03T16:23:07.073+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5ddab272
+2025-09-03T16:23:07.075+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-03T16:23:07.215+05:30  WARN [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-03T16:23:07.237+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-03T16:23:08.211+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-03T16:23:08.518+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-03T16:23:08.812+05:30  WARN [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-03T16:23:08.860+05:30  WARN [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-03T16:23:09.901+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-03T16:23:09.923+05:30  WARN [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-03T16:23:09.937+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoints beneath base path '/actuator'
+2025-09-03T16:23:10.048+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-03T16:23:10.076+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-03T16:23:10.081+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-03T16:23:10.091+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-03T16:23:10.092+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-03T16:23:10.092+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-03T16:23:10.092+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-03T16:23:10.092+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-03T16:23:10.092+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-03T16:23:10.092+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-03T16:23:10.341+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-03T16:23:10.343+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-03T16:23:10.346+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-03T16:23:10.348+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756896790347 with initial instances count: 2
+2025-09-03T16:23:10.353+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ACCOUNTSERVICE with eureka with status UP
+2025-09-03T16:23:10.354+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756896790354, current=UP, previous=STARTING]
+2025-09-03T16:23:10.357+05:30  INFO [AccountService,,] 19016 --- [AccountService] [DiscoveryClient-InstanceInfoReplicator-%d] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081: registering service...
+2025-09-03T16:23:10.374+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-09-03T16:23:10.375+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-03T16:23:10.405+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] c.w.archana.AccountServiceApplication    : Started AccountServiceApplication in 10.113 seconds (process running for 11.476)
+2025-09-03T16:23:10.421+05:30  INFO [AccountService,,] 19016 --- [AccountService] [DiscoveryClient-InstanceInfoReplicator-%d] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081 - registration status: 204
+2025-09-03T16:23:10.971+05:30  INFO [AccountService,,] 19016 --- [AccountService] [RMI TCP Connection(8)-127.0.0.1] [                                                 ] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03T16:23:10.971+05:30  INFO [AccountService,,] 19016 --- [AccountService] [RMI TCP Connection(8)-127.0.0.1] [                                                 ] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-03T16:23:10.973+05:30  INFO [AccountService,,] 19016 --- [AccountService] [RMI TCP Connection(8)-127.0.0.1] [                                                 ] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-09-03T16:23:42.387+05:30  WARN [AccountService,68b81e3690cb51a8198bda137f6e064b,198bda137f6e064b] 19016 --- [AccountService] [http-nio-8081-exec-4] [68b81e3690cb51a8198bda137f6e064b-198bda137f6e064b] i.m.p.PrometheusMeterRegistry            : The meter (MeterId{name='http.client.requests.active', tags=[tag(clientName=com.wipro.archana.client.CustomerClient),tag(http.method=GET),tag(http.status_code=CLIENT_ERROR),tag(http.url=/getCustomer/{id})]}) registration has failed: Prometheus requires that all meters with the same name have the same set of tag keys. There is already an existing meter named 'http_client_requests_active_seconds' containing tag keys [client_name, exception, method, outcome, status, uri]. The meter you are attempting to register has keys [clientName, http_method, http_status_code, http_url]. Note that subsequent logs will be logged at debug level.
+2025-09-03T16:23:57.810+05:30 ERROR [AccountService,,] 19016 --- [AccountService] [http-nio-8081-exec-4] [                                                 ] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: feign.FeignException$NotFound: [404 Not found] during [GET] to [http://localhost:8080/api/customer/getCustomer/5] [CustomerClient#getCustomerById(Long)]: [<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE>404 Not found</TITLE>
+</HEAD><BODY><H1>Not found</H1>
+The requested URL /api/customer/getCustomer/5 was not found on this server</BODY></HTML>
+]] with root cause
+
+feign.FeignException$NotFound: [404 Not found] during [GET] to [http://localhost:8080/api/customer/getCustomer/5] [CustomerClient#getCustomerById(Long)]: [<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE>404 Not found</TITLE>
+</HEAD><BODY><H1>Not found</H1>
+The requested URL /api/customer/getCustomer/5 was not found on this server</BODY></HTML>
+]
+	at feign.FeignException.clientErrorStatus(FeignException.java:249) ~[feign-core-13.6.jar:na]
+	at feign.FeignException.errorStatus(FeignException.java:223) ~[feign-core-13.6.jar:na]
+	at feign.FeignException.errorStatus(FeignException.java:213) ~[feign-core-13.6.jar:na]
+	at feign.codec.ErrorDecoder$Default.decode(ErrorDecoder.java:103) ~[feign-core-13.6.jar:na]
+	at feign.InvocationContext.decodeError(InvocationContext.java:133) ~[feign-core-13.6.jar:na]
+	at feign.InvocationContext.proceed(InvocationContext.java:80) ~[feign-core-13.6.jar:na]
+	at feign.ResponseHandler.handleResponse(ResponseHandler.java:69) ~[feign-core-13.6.jar:na]
+	at feign.SynchronousMethodHandler.executeAndDecode(SynchronousMethodHandler.java:109) ~[feign-core-13.6.jar:na]
+	at feign.SynchronousMethodHandler.invoke(SynchronousMethodHandler.java:53) ~[feign-core-13.6.jar:na]
+	at feign.ReflectiveFeign$FeignInvocationHandler.invoke(ReflectiveFeign.java:104) ~[feign-core-13.6.jar:na]
+	at jdk.proxy3/jdk.proxy3.$Proxy175.getCustomerById(Unknown Source) ~[na:na]
+	at com.wipro.archana.service.AccountServiceImpl.saveAccount(AccountServiceImpl.java:27) ~[classes/:na]
+	at com.wipro.archana.controller.AccountController.saveAccount(AccountController.java:25) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.44.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.44.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-09-03T16:25:39.816+05:30 ERROR [AccountService,,] 19016 --- [AccountService] [http-nio-8081-exec-5] [                                                 ] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: feign.FeignException$NotFound: [404 Not found] during [GET] to [http://localhost:8080/api/customer/getCustomer/2] [CustomerClient#getCustomerById(Long)]: [<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE>404 Not found</TITLE>
+</HEAD><BODY><H1>Not found</H1>
+The requested URL /api/customer/getCustomer/2 was not found on this server</BODY></HTML>
+]] with root cause
+
+feign.FeignException$NotFound: [404 Not found] during [GET] to [http://localhost:8080/api/customer/getCustomer/2] [CustomerClient#getCustomerById(Long)]: [<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE>404 Not found</TITLE>
+</HEAD><BODY><H1>Not found</H1>
+The requested URL /api/customer/getCustomer/2 was not found on this server</BODY></HTML>
+]
+	at feign.FeignException.clientErrorStatus(FeignException.java:249) ~[feign-core-13.6.jar:na]
+	at feign.FeignException.errorStatus(FeignException.java:223) ~[feign-core-13.6.jar:na]
+	at feign.FeignException.errorStatus(FeignException.java:213) ~[feign-core-13.6.jar:na]
+	at feign.codec.ErrorDecoder$Default.decode(ErrorDecoder.java:103) ~[feign-core-13.6.jar:na]
+	at feign.InvocationContext.decodeError(InvocationContext.java:133) ~[feign-core-13.6.jar:na]
+	at feign.InvocationContext.proceed(InvocationContext.java:80) ~[feign-core-13.6.jar:na]
+	at feign.ResponseHandler.handleResponse(ResponseHandler.java:69) ~[feign-core-13.6.jar:na]
+	at feign.SynchronousMethodHandler.executeAndDecode(SynchronousMethodHandler.java:109) ~[feign-core-13.6.jar:na]
+	at feign.SynchronousMethodHandler.invoke(SynchronousMethodHandler.java:53) ~[feign-core-13.6.jar:na]
+	at feign.ReflectiveFeign$FeignInvocationHandler.invoke(ReflectiveFeign.java:104) ~[feign-core-13.6.jar:na]
+	at jdk.proxy3/jdk.proxy3.$Proxy175.getCustomerById(Unknown Source) ~[na:na]
+	at com.wipro.archana.service.AccountServiceImpl.saveAccount(AccountServiceImpl.java:27) ~[classes/:na]
+	at com.wipro.archana.controller.AccountController.saveAccount(AccountController.java:25) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.44.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.10.jar:6.2.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.44.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.10.jar:6.2.10]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.44.jar:10.1.44]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-09-03T16:26:20.601+05:30  INFO [AccountService,,] 19016 --- [AccountService] [File Watcher] [                                                 ] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-03T16:26:20.648+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application ACCOUNTSERVICE with eureka with status DOWN
+2025-09-03T16:26:20.648+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756896980648, current=DOWN, previous=UP]
+2025-09-03T16:26:20.650+05:30  INFO [AccountService,,] 19016 --- [AccountService] [DiscoveryClient-InstanceInfoReplicator-%d] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081: registering service...
+2025-09-03T16:26:20.653+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03T16:26:20.662+05:30  INFO [AccountService,,] 19016 --- [AccountService] [tomcat-shutdown] [                                                 ] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-03T16:26:20.668+05:30  INFO [AccountService,,] 19016 --- [AccountService] [DiscoveryClient-InstanceInfoReplicator-%d] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081 - registration status: 204
+2025-09-03T16:26:20.695+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-03T16:26:20.703+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-03T16:26:20.753+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-03T16:26:20.920+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-09-03T16:26:23.926+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-09-03T16:26:23.950+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081 - deregister  status: 200
+2025-09-03T16:26:23.951+05:30  INFO [AccountService,,] 19016 --- [AccountService] [Thread-1] [                                                 ] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-09-03T16:26:25.092+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] c.w.archana.AccountServiceApplication    : Starting AccountServiceApplication using Java 21.0.7 with PID 19016 (D:\Capstone Project\AccountService\target\classes started by sss in D:\Capstone Project\AccountService)
+2025-09-03T16:26:25.092+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] c.w.archana.AccountServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-03T16:26:25.094+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-03T16:26:25.094+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AccountService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-03T16:26:25.757+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-03T16:26:25.771+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 1 JPA repository interface.
+2025-09-03T16:26:25.886+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4957cb4c-219b-374b-9c48-c11f2afb88ba
+2025-09-03T16:26:26.030+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-09-03T16:26:26.032+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-03T16:26:26.032+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03T16:26:26.089+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-03T16:26:26.089+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 995 ms
+2025-09-03T16:26:26.297+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-03T16:26:26.300+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-03T16:26:26.327+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-03T16:26:26.329+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-09-03T16:26:26.444+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@278a78b2
+2025-09-03T16:26:26.445+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-09-03T16:26:26.446+05:30  WARN [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-03T16:26:26.447+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-03T16:26:26.494+05:30  INFO [AccountService,,] 19016 --- [AccountService] [restartedMain] [                                                 ] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-03T16:26:44.386+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] c.w.archana.AccountServiceApplication    : Starting AccountServiceApplication using Java 21.0.7 with PID 8580 (D:\Capstone Project\AccountService\target\classes started by sss in D:\Capstone Project\AccountService)
+2025-09-03T16:26:44.390+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] c.w.archana.AccountServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-09-03T16:26:44.449+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:9093
+2025-09-03T16:26:44.450+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=AccountService, profiles=[default], label=null, version=577b693cfd8cfeb4cb55e085595edf2a58283140, state=
+2025-09-03T16:26:44.453+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-03T16:26:44.453+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-03T16:26:45.882+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-03T16:26:46.056+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 162 ms. Found 1 JPA repository interface.
+2025-09-03T16:26:46.270+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4957cb4c-219b-374b-9c48-c11f2afb88ba
+2025-09-03T16:26:46.811+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-09-03T16:26:46.826+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-03T16:26:46.826+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-03T16:26:46.907+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-03T16:26:46.907+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2452 ms
+2025-09-03T16:26:47.659+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-03T16:26:47.737+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-03T16:26:47.783+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-03T16:26:48.108+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-03T16:26:48.144+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-03T16:26:48.445+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@31813b2b
+2025-09-03T16:26:48.446+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-03T16:26:48.575+05:30  WARN [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-03T16:26:48.600+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-03T16:26:49.592+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-03T16:26:49.676+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-03T16:26:49.881+05:30  WARN [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-03T16:26:49.929+05:30  WARN [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-09-03T16:26:50.977+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-09-03T16:26:50.998+05:30  WARN [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-09-03T16:26:51.012+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoints beneath base path '/actuator'
+2025-09-03T16:26:51.123+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-09-03T16:26:51.147+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-09-03T16:26:51.153+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-03T16:26:51.163+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-09-03T16:26:51.163+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-09-03T16:26:51.163+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-09-03T16:26:51.164+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-09-03T16:26:51.164+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-09-03T16:26:51.164+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-09-03T16:26:51.164+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-09-03T16:26:51.436+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-09-03T16:26:51.438+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-09-03T16:26:51.441+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-09-03T16:26:51.442+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1756897011442 with initial instances count: 2
+2025-09-03T16:26:51.447+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ACCOUNTSERVICE with eureka with status UP
+2025-09-03T16:26:51.447+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756897011447, current=UP, previous=STARTING]
+2025-09-03T16:26:51.450+05:30  INFO [AccountService,,] 8580 --- [AccountService] [DiscoveryClient-InstanceInfoReplicator-%d] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081: registering service...
+2025-09-03T16:26:51.468+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-09-03T16:26:51.470+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-09-03T16:26:51.499+05:30  INFO [AccountService,,] 8580 --- [AccountService] [restartedMain] [                                                 ] c.w.archana.AccountServiceApplication    : Started AccountServiceApplication in 8.774 seconds (process running for 9.986)
+2025-09-03T16:26:51.513+05:30  INFO [AccountService,,] 8580 --- [AccountService] [DiscoveryClient-InstanceInfoReplicator-%d] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081 - registration status: 204
+2025-09-03T16:26:51.971+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(9)-127.0.0.1] [                                                 ] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-03T16:26:51.972+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(9)-127.0.0.1] [                                                 ] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-03T16:26:51.974+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(9)-127.0.0.1] [                                                 ] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-03T16:26:55.214+05:30  WARN [AccountService,68b81ef7d87c3195fd92a30b73da125e,fd92a30b73da125e] 8580 --- [AccountService] [http-nio-8081-exec-2] [68b81ef7d87c3195fd92a30b73da125e-fd92a30b73da125e] i.m.p.PrometheusMeterRegistry            : The meter (MeterId{name='http.client.requests.active', tags=[tag(clientName=com.wipro.archana.client.CustomerClient),tag(http.method=GET),tag(http.status_code=CLIENT_ERROR),tag(http.url=/getCustomer/{id})]}) registration has failed: Prometheus requires that all meters with the same name have the same set of tag keys. There is already an existing meter named 'http_client_requests_active_seconds' containing tag keys [client_name, exception, method, outcome, status, uri]. The meter you are attempting to register has keys [clientName, http_method, http_status_code, http_url]. Note that subsequent logs will be logged at debug level.
+2025-09-03T16:27:44.181+05:30  WARN [AccountService,,] 8580 --- [AccountService] [AsyncReporter{ZipkinHttpClientSender{http://localhost:9411/api/v2/spans}}] [                                                 ] z.r.i.AsyncReporter$BoundedAsyncReporter : Spans were dropped due to exceptions. All subsequent errors will be logged at FINE level.
+2025-09-03T16:27:44.181+05:30  WARN [AccountService,,] 8580 --- [AccountService] [AsyncReporter{ZipkinHttpClientSender{http://localhost:9411/api/v2/spans}}] [                                                 ] z.r.i.AsyncReporter$BoundedAsyncReporter : Dropped 1 spans due to IOException(/127.0.0.1:51301: GOAWAY received)
+
+java.io.IOException: /127.0.0.1:51301: GOAWAY received
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:967) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:na]
+	at org.springframework.boot.actuate.autoconfigure.tracing.zipkin.ZipkinHttpClientSender.postSpans(ZipkinHttpClientSender.java:60) ~[spring-boot-actuator-autoconfigure-3.5.5.jar:3.5.5]
+	at org.springframework.boot.actuate.autoconfigure.tracing.zipkin.HttpSender.postSpans(HttpSender.java:69) ~[spring-boot-actuator-autoconfigure-3.5.5.jar:3.5.5]
+	at org.springframework.boot.actuate.autoconfigure.tracing.zipkin.HttpSender.postSpans(HttpSender.java:41) ~[spring-boot-actuator-autoconfigure-3.5.5.jar:3.5.5]
+	at zipkin2.reporter.BaseHttpSender.send(BaseHttpSender.java:123) ~[zipkin-reporter-3.5.1.jar:na]
+	at zipkin2.reporter.internal.AsyncReporter$BoundedAsyncReporter.flush(AsyncReporter.java:266) ~[zipkin-reporter-3.5.1.jar:na]
+	at zipkin2.reporter.internal.AsyncReporter$Flusher.run(AsyncReporter.java:352) ~[zipkin-reporter-3.5.1.jar:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.io.IOException: /127.0.0.1:51301: GOAWAY received
+	at java.net.http/jdk.internal.net.http.Http2Connection.handleGoAway(Http2Connection.java:1362) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.Http2Connection.handleConnectionFrame(Http2Connection.java:1170) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.Http2Connection.processFrame(Http2Connection.java:932) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.frame.FramesDecoder.decode(FramesDecoder.java:155) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.Http2Connection$FramesController.processReceivedData(Http2Connection.java:310) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.Http2Connection.asyncReceive(Http2Connection.java:859) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.Http2Connection$Http2TubeSubscriber.processQueue(Http2Connection.java:1756) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.common.SequentialScheduler$LockingRestartableTask.run(SequentialScheduler.java:182) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.common.SequentialScheduler$CompleteRestartableTask.run(SequentialScheduler.java:149) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.common.SequentialScheduler$SchedulableTask.run(SequentialScheduler.java:207) ~[java.net.http:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	... 1 common frames omitted
+
+2025-09-03T16:31:51.169+05:30  INFO [AccountService,,] 8580 --- [AccountService] [AsyncResolver-bootstrap-executor-%d] [                                                 ] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-03T16:36:51.215+05:30  INFO [AccountService,,] 8580 --- [AccountService] [AsyncResolver-bootstrap-executor-%d] [                                                 ] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-03T16:41:51.231+05:30  INFO [AccountService,,] 8580 --- [AccountService] [AsyncResolver-bootstrap-executor-%d] [                                                 ] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-03T16:45:04.183+05:30  INFO [AccountService,68b8232871717f4dac7b437080ac40eb,ac7b437080ac40eb] 8580 --- [AccountService] [http-nio-8081-exec-3] [68b8232871717f4dac7b437080ac40eb-ac7b437080ac40eb] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 13377 ms
+2025-09-03T16:46:51.237+05:30  INFO [AccountService,,] 8580 --- [AccountService] [AsyncResolver-bootstrap-executor-%d] [                                                 ] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-09-03T16:48:19.656+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(33)-127.0.0.1] [                                                 ] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-09-03T16:48:19.659+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(33)-127.0.0.1] [                                                 ] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application ACCOUNTSERVICE with eureka with status DOWN
+2025-09-03T16:48:19.659+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(33)-127.0.0.1] [                                                 ] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1756898299659, current=DOWN, previous=UP]
+2025-09-03T16:48:19.659+05:30  INFO [AccountService,,] 8580 --- [AccountService] [DiscoveryClient-InstanceInfoReplicator-%d] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081: registering service...
+2025-09-03T16:48:19.663+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(33)-127.0.0.1] [                                                 ] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-03T16:48:19.677+05:30  INFO [AccountService,,] 8580 --- [AccountService] [DiscoveryClient-InstanceInfoReplicator-%d] [                                                 ] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNTSERVICE/DESKTOP-EM164SF:AccountService:8081 - registration status: 204
+2025-09-03T16:48:19.679+05:30  INFO [AccountService,,] 8580 --- [AccountService] [tomcat-shutdown] [                                                 ] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-03T16:48:19.690+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(33)-127.0.0.1] [                                                 ] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-03T16:48:19.727+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(33)-127.0.0.1] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-03T16:48:19.752+05:30  INFO [AccountService,,] 8580 --- [AccountService] [RMI TCP Connection(33)-127.0.0.1] [                                                 ] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
